@@ -1,2 +1,2 @@
-# Care-Pulse-Analytics
-An end-to-end analysis of cardiac patient admissions across Egyptian hospitals, uncovering the risk factors behind poor outcomes, 30-day readmissions, and high treatment costs. The project turns raw, messy hospital records into an interactive dashboard and actionable recommendations for better patient care and smarter resource use.
+# HeartScope-Analytics
+HeartScope Analytics is a healthcare analytics project that analyzes cardiac patient data from Egyptian hospitals to identify key risk factors, treatment costs, and 30-day readmissions, supporting data-driven healthcare decisions.
