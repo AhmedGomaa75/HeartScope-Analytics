@@ -1,11 +1,12 @@
-::: {align="center"}
+<div align="center">
+
 # 🫀 HeartScope
 
 ### Hospital Data Analytics & Heart Disease Insights
 
 **An end-to-end data analytics project exploring cardiac admissions, treatment costs, clinical indicators, and patient outcomes.**
 
-[![Google Drive](https://img.shields.io/badge/Google_Drive-Project_Files-4285F4?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/drive/folders/1wlw2soH9ea7IVM6B-qv1l-_Pk6IfiDuF?usp=sharing)
+[![Google Drive](https://img.shields.io/badge/Google_Drive-Project_Files-0F9D58?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/drive/folders/1wlw2soH9ea7IVM6B-qv1l-_Pk6IfiDuF?usp=sharing)
 
 ![Admissions](https://img.shields.io/badge/Admissions-51%2C000-4CC9FF?style=for-the-badge&labelColor=0B1B33)
 ![Hospitals](https://img.shields.io/badge/Hospitals-12-2EA7F1?style=for-the-badge&labelColor=0B1B33)
@@ -16,7 +17,8 @@
 ![Tableau](https://img.shields.io/badge/Tableau-0F5ECC?style=for-the-badge)
 ![Power_BI](https://img.shields.io/badge/Power_BI-0D51C4?style=for-the-badge)
 ![Python](https://img.shields.io/badge/Python-0B44BC?style=for-the-badge)
-:::
+
+</div>
 
 ---
 
@@ -124,9 +126,125 @@ Based on the analytical findings, three operational focus areas are highlighted 
 1. **Data Understanding & Profiling** — Audited 52,200 raw records to assess completeness, distributions, and anomalies.
 2. **Data Cleaning & Preparation** — Standardized hospital names, enforced strict cost and date data types, removed duplicates and out-of-range values, yielding 51,000 clean records.
 3. **Dimensional Data Modelling (Star Schema)** — Architected a star schema (**1 Fact Table + 6 Dimension Tables**) in MySQL 8 and mirrored it in Excel Power Pivot:
+
    ```text
                      [ Dim_Hospital ]     [ Dim_Department ]
                             \                    /
    [ Dim_Date ] --------> [ Fact_Admissions ] <-------- [ Dim_Patient ]
                             /                    \
                     [ Dim_Diagnosis ]      [ Dim_Insurance ]
+   ```
+
+4. **Exploratory Analysis** — Analyzed clinical markers, cost distributions, and outcome rates across diagnosis cohorts.
+5. **KPI Development & Cross-Tool Validation** — Defined standardized DAX and SQL measures and reconciled all metrics across Excel, MySQL, Tableau, and Power BI.
+6. **Interactive Visualization & Delivery** — Built dashboards across three BI platforms alongside a comprehensive final report and presentation deck.
+
+---
+
+## 🖼️ Dashboard Previews
+
+| Power BI — Executive Overview | Tableau — Clinical & Cost Analysis |
+| :---: | :---: |
+| ![Power BI Dashboard](assets/powerbi_overview.png) | ![Tableau Dashboard](assets/tableau_dashboard.png) |
+
+---
+
+## 📈 Dashboards & Deliverables
+
+| Deliverable | Description |
+| :--- | :--- |
+| **Excel — Overview** | High-level summary of admissions, demographics, and hospital performance |
+| **Excel — Clinical & Outcomes** | Clinical markers (troponin, blood sugar, EF) and mortality/readmission analysis |
+| **Excel — Cost & Resources** | Department-level expenditure, cost tiers, and insurance coverage breakdown |
+| **Tableau** | Five interactive dashboard pages exploring clinical, financial, and geographic trends |
+| **Power BI** | Multi-page interactive report (`Overview`, `Clinical & Risk`, `Cost & Operations`, `Insights`) |
+| **SQL** | Data cleaning scripts, star schema DDL, and analytical KPI queries |
+| **Python** | Exploratory data analysis (EDA) notebooks and statistical validation scripts |
+| **Documentation** | Final analytical report (PDF) and project defense presentation (PPTX) |
+
+### 📂 Repository & Google Drive Structure
+
+> **Note:** SQL scripts and Python notebooks are hosted directly in this repository for easy code review, while large datasets, packaged BI files, and presentations are organized in our shared Google Drive folder.
+
+🔗 **Google Drive Link:** [Open HeartScope Analytics Folder on Google Drive](https://drive.google.com/drive/folders/1wlw2soH9ea7IVM6B-qv1l-_Pk6IfiDuF?usp=sharing)
+
+```text
+HeartScope/
+├── assets/                          # Dashboard screenshots for README preview (GitHub)
+│   ├── powerbi_overview.png
+│   └── tableau_dashboard.png
+│
+├── SQL/                             # Direct code access on GitHub & Drive
+│   ├── 01_data_cleaning.sql
+│   ├── 02_star_schema.sql
+│   └── 03_kpi_queries.sql
+│
+├── Python/                          # Direct code access on GitHub & Drive
+│   └── HeartScope_EDA.ipynb
+│
+└── [Google Drive Hosted Files]/
+    ├── Dataset/
+    │   ├── raw_cardiac_admissions.csv
+    │   └── cleaned_cardiac_admissions.csv
+    ├── Excel/
+    │   └── HeartScope_Excel_Dashboards.xlsx
+    ├── Tableau/
+    │   └── HeartScope_Tableau.twbx
+    ├── Power-BI/
+    │   └── HeartScope_Report.pbix
+    └── Documentation/
+        ├── HeartScope_Final_Report.pdf
+        └── HeartScope_Presentation.pptx
+```
+
+---
+
+## 👥 Team & Supervision
+
+| Team Member | Role | Responsibilities |
+| :--- | :--- | :--- |
+| **Ahmed Gomaa** | **Team Leader** | Project coordination, Excel data model, DAX measures, Excel dashboards, Power BI report, final report, and presentation |
+| **Jana Mostafa** | **SQL & Tableau Developer** | MySQL database design, data cleaning, star schema architecture, KPI queries, and Tableau dashboards |
+| **Bassem Taher** | **Python Analyst** | Exploratory data analysis (EDA), Python scripting, and statistical validation |
+| **Mariam Mostafa** | **Data Analyst** | *(Add specific role/responsibilities here if applicable)* |
+| **Menna Roshdy** | **Data Analyst** | *(Add specific role/responsibilities here if applicable)* |
+
+### Project Supervision
+
+**Prof. Amal Mahmoud**  
+Digital Egypt Pioneers Initiative (DEPI)  
+Ministry of Communications and Information Technology  
+Junior Data Analysis Track — 2025/2026
+
+---
+
+## 🗂️ Dataset Information & Transparency
+
+| Attribute | Description |
+| :--- | :--- |
+| **Subject** | Cardiac hospital admissions |
+| **Geographic Scope** | 12 hospitals across 10 governorates in Egypt (as labeled in dataset) |
+| **Time Period** | 2023–2025 |
+| **Raw / Clean Records** | 52,200 raw records → 51,000 clean records |
+| **Granularity** | One row per patient admission |
+| **Source** | Publicly archived Kaggle dataset |
+
+### Data Source & Limitations
+
+- **Source Provenance:** The dataset was sourced from a publicly archived Kaggle dataset on cardiac admissions; because the original dataset URL is no longer actively linked, its representation of the broader Egyptian healthcare system has not been independently verified.
+- **Currency & Inflation:** Treatment costs are analyzed in nominal Egyptian Pounds (EGP) without inflation adjustment across the 2023–2025 timeframe.
+- **Analytical Scope:** Observed statistical relationships reflect associations within the analyzed dataset and do not establish clinical causation.
+
+## ⚖️ Disclaimer
+
+**HeartScope is an educational data analytics project developed for training and portfolio demonstration purposes. It is not intended to provide medical advice, clinical diagnosis, or treatment recommendations.**
+
+---
+
+<div align="center">
+
+**HeartScope — Turning Healthcare Data into Clearer Insights.**
+
+*DEPI | Junior Data Analysis Track | 2025–2026*
+
+</div>
